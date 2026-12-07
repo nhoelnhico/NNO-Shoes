@@ -2,7 +2,7 @@ import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import type { CartItem, Product } from "@/types";
 
-const MAX_QTY = 10;
+export const MAX_QTY = 10;
 
 interface CartState {
   items: CartItem[];
@@ -64,3 +64,4 @@ export const selectItemCount = (state: CartState) =>
 
 export const selectSubtotal = (state: CartState) =>
   state.items.reduce((sum, i) => sum + i.product.price * i.quantity, 0);
+
