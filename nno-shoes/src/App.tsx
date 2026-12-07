@@ -1,8 +1,12 @@
-<Routes>
-  <Route element={<Layout />}>
-    <Route index element={<ProductListPage />} />
-    <Route path="product/:slug" element={<ProductDetailPage />} />
-    <Route path="cart" element={<CartPage />} />
-    <Route path="*" element={<NotFoundPage />} />
-  </Route>
-</Routes>
+import { Button } from "@/components/ui/button";
+
+function App() {
+  return (
+    <div className="flex min-h-svh items-center justify-center gap-4">
+      <h1 className="text-3xl font-bold">NNO-Shoes</h1>
+      <Button>Shop now</Button>
+    </div>
+  );
+}
+
+export default App;
