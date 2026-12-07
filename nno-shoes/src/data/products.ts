@@ -1,0 +1,108 @@
+import type { Product } from "@/types";
+
+export const products: Product[] = [
+  {
+    id: "nno-001",
+    slug: "nno-runner-one",
+    name: "NNO Runner One",
+    brand: "NNO",
+    category: "Running",
+    colorway: "Volt / Black",
+    price: 5495,
+    sizes: [7, 7.5, 8, 8.5, 9, 9.5, 10, 11],
+    image: "/products/runner-one.jpg",
+    description:
+      "A lightweight daily trainer with a responsive foam midsole and breathable engineered mesh upper. Built for 5Ks and everyday miles.",
+  },
+  {
+    id: "nno-002",
+    slug: "nno-tempo-glide",
+    name: "NNO Tempo Glide",
+    brand: "NNO",
+    category: "Running",
+    colorway: "Cloud White / Sky Blue",
+    price: 6995,
+    sizes: [8, 8.5, 9, 9.5, 10, 10.5, 11, 12],
+    image: "/products/tempo-glide.jpg",
+    description:
+      "Rocker-shaped geometry and a plush stack for long runs. A carbon-infused plate adds snap when you pick up the pace.",
+  },
+  {
+    id: "nno-003",
+    slug: "nno-court-king",
+    name: "NNO Court King",
+    brand: "NNO",
+    category: "Basketball",
+    colorway: "Royal Blue / Gold",
+    price: 7495,
+    sizes: [8, 9, 9.5, 10, 10.5, 11, 12, 13],
+    image: "/products/court-king.jpg",
+    description:
+      "A high-top built for explosive cuts, with ankle lockdown, a herringbone outsole for grip, and cushioning that handles hard landings.",
+  },
+  {
+    id: "nno-004",
+    slug: "nno-fastbreak-low",
+    name: "NNO Fastbreak Low",
+    brand: "NNO",
+    category: "Basketball",
+    colorway: "Triple Black",
+    price: 5995,
+    sizes: [7.5, 8, 8.5, 9, 10, 11, 12],
+    image: "/products/fastbreak-low.jpg",
+    description:
+      "A low-cut guard shoe tuned for speed. Responsive forefoot cushioning and a firm heel counter keep you quick and stable.",
+  },
+  {
+    id: "nno-005",
+    slug: "nno-street-classic",
+    name: "NNO Street Classic",
+    brand: "NNO",
+    category: "Lifestyle",
+    colorway: "White / Gum",
+    price: 4295,
+    sizes: [6, 7, 7.5, 8, 8.5, 9, 10, 11],
+    image: "/products/street-classic.jpg",
+    description:
+      "A clean leather low-top on a vintage gum sole. Goes with everything, from jeans to shorts.",
+  },
+  {
+    id: "nno-006",
+    slug: "nno-retro-wave",
+    name: "NNO Retro Wave",
+    brand: "NNO",
+    category: "Lifestyle",
+    colorway: "Cream / Forest Green",
+    price: 4995,
+    sizes: [7, 8, 8.5, 9, 9.5, 10, 11],
+    image: "/products/retro-wave.jpg",
+    description:
+      "A '90s-inspired runner silhouette with suede overlays and a chunky midsole. Retro looks with modern comfort.",
+  },
+  {
+    id: "nno-007",
+    slug: "nno-kickflip-pro",
+    name: "NNO Kickflip Pro",
+    brand: "NNO",
+    category: "Skate",
+    colorway: "Black / White",
+    price: 3795,
+    sizes: [7, 8, 9, 9.5, 10, 10.5, 11, 12],
+    image: "/products/kickflip-pro.jpg",
+    description:
+      "A durable suede skate shoe with a reinforced ollie zone, vulcanized sole for board feel, and padded collar.",
+  },
+  {
+    id: "nno-008",
+    slug: "nno-grind-mid",
+    name: "NNO Grind Mid",
+    brand: "NNO",
+    category: "Skate",
+    colorway: "Burgundy / Off-White",
+    price: 4195,
+    sizes: [7.5, 8, 8.5, 9, 10, 11],
+    image: "/products/grind-mid.jpg",
+    description:
+      "A mid-top skate shoe with extra ankle protection, a cupsole for impact, and canvas that breaks in fast.",
+  },
+];

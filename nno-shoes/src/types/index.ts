@@ -2,14 +2,14 @@ export type Category = "Running" | "Basketball" | "Lifestyle" | "Skate";
 
 export interface Product {
   id: string;
-  slug: string;          // used in the URL: /product/nno-runner-one
+  slug: string;
   name: string;
   brand: string;
   category: Category;
   colorway: string;
-  price: number;         // whole pesos
-  sizes: number[];       // US sizes available
-  image: string;         // "/products/runner-one.jpg"
+  price: number; // whole pesos
+  sizes: number[]; // US sizes in stock
+  image: string; // path inside /public
   description: string;
 }
 
