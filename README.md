@@ -50,7 +50,7 @@ npm run lint    # ESLint (no `any` allowed)
 
 ### Product Detail
 
-![Product detail page](nno-shoesdocs/screenshots/detail.png)
+![Product detail page](nno-shoes/docs/screenshots/detail.png)
 
 ### Cart
 
