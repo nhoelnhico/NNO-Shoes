@@ -1,75 +1,67 @@
-# React + TypeScript + Vite
+# NNO-Shoes
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React + TypeScript e-commerce frontend built for Mini Project 2 (AIM-FSDAI).
 
-Currently, two official plugins are available:
+**Live demo:** https://nno-shoes.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Product
 
-## React Compiler
+NNO-Shoes is an online sneaker store selling running, basketball, lifestyle, and skate shoes. Shoppers can browse the catalog, choose a US size, and manage a cart. Sneakers are a different product category from my capstone.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React + TypeScript (Vite)
+- Zustand (cart state, persisted to localStorage)
+- shadcn/ui + Tailwind CSS
+- React Router
+- Deployed on Vercel
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Pages
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Product Listing** (`/`): responsive grid of all sneakers with image, category, colorway, and price.
+- **Product Detail** (`/product/:slug`): large product image, description, size picker, and Add to Cart with a confirmation toast.
+- **Cart** (`/cart`): cart lines with quantity +/−, remove, clear cart, and an order summary with subtotal and total.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Setup
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Requires Node.js 20+.
 
+```bash
+git clone https://github.com/nhoelnhico/NNO-Shoes.git
+cd NNO-Shoes
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Then open http://localhost:5173.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Other scripts:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```bash
+npm run build   # type-check and production build
+npm run lint    # ESLint (no `any` allowed)
 ```
+
+## Screenshots
+
+### Product Listing
+
+![Product listing page](docs/screenshots/listing.png)
+
+### Product Detail
+
+![Product detail page](docs/screenshots/detail.png)
+
+### Cart
+
+![Cart page](docs/screenshots/cart.png)
+
+### Mobile
+
+| Listing                                                | Cart                                             |
+| ------------------------------------------------------ | ------------------------------------------------ |
+| ![Mobile listing](docs/screenshots/mobile-listing.png) | ![Mobile cart](docs/screenshots/mobile-cart.png) |
+
+## Live Demo (stretch goal)
+
+https://nno-shoes.vercel.app/
