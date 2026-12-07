@@ -1,0 +1,15 @@
+import { Outlet } from "react-router";
+import { Toaster } from "@/components/ui/sonner";
+import { Header } from "./Header";
+
+export function Layout() {
+  return (
+    <div className="min-h-svh bg-background">
+      <Header />
+      <main className="container mx-auto px-4 py-6">
+        <Outlet />
+      </main>
+      <Toaster position="bottom-center" />
+    </div>
+  );
+}
