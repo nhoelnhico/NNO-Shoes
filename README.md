@@ -46,21 +46,21 @@ npm run lint    # ESLint (no `any` allowed)
 
 ### Product Listing
 
-![Product listing page](docs/screenshots/listing.png)
+![Product listing page](nno-shoes/docs/screenshots/listing.png)
 
 ### Product Detail
 
-![Product detail page](docs/screenshots/detail.png)
+![Product detail page](nno-shoesdocs/screenshots/detail.png)
 
 ### Cart
 
-![Cart page](docs/screenshots/cart.png)
+![Cart page](nno-shoesdocs/screenshots/cart.png)
 
 ### Mobile
 
-| Listing                                                | Cart                                             |
-| ------------------------------------------------------ | ------------------------------------------------ |
-| ![Mobile listing](docs/screenshots/mobile-listing.png) | ![Mobile cart](docs/screenshots/mobile-cart.png) |
+| Listing                                                         | Cart                                                      |
+| --------------------------------------------------------------- | --------------------------------------------------------- |
+| ![Mobile listing](nno-shoesdocs/screenshots/mobile-listing.png) | ![Mobile cart](nno-shoesdocs/screenshots/mobile-cart.png) |
 
 ## Live Demo (stretch goal)
 
