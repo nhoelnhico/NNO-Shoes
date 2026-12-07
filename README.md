@@ -54,13 +54,13 @@ npm run lint    # ESLint (no `any` allowed)
 
 ### Cart
 
-![Cart page](nno-shoesdocs/screenshots/cart.png)
+![Cart page](nno-shoes/docs/screenshots/cart.png)
 
 ### Mobile
 
-| Listing                                                         | Cart                                                      |
-| --------------------------------------------------------------- | --------------------------------------------------------- |
-| ![Mobile listing](nno-shoesdocs/screenshots/mobile-listing.png) | ![Mobile cart](nno-shoesdocs/screenshots/mobile-cart.png) |
+| Listing                                                          | Cart                                                       |
+| ---------------------------------------------------------------- | ---------------------------------------------------------- |
+| ![Mobile listing](nno-shoes/docs/screenshots/mobile-listing.png) | ![Mobile cart](nno-shoes/docs/screenshots/mobile-cart.png) |
 
 ## Live Demo (stretch goal)
 
