@@ -12,45 +12,55 @@ interface CartState {
   clearCart: () => void;
 }
 
-// same shoe in a different size = separate cart line
-const isLine = (i: CartItem, productId: string, size: number) =>
-  i.product.id === productId && i.size === size;
+// Same shoe in a different size = separate cart line
+const isLine = (item: CartItem, productId: string, size: number) =>
+  item.product.id === productId && item.size === size;
 
 export const useCartStore = create<CartState>()(
   persist(
     (set) => ({
       items: [],
+
       addItem: (product, size) =>
-        set((s) => {
-          const exists = s.items.some((i) => isLine(i, product.id, size));
+        set((state) => {
+          const exists = state.items.some((i) => isLine(i, product.id, size));
           return {
             items: exists
-              ? s.items.map((i) =>
+              ? state.items.map((i) =>
                   isLine(i, product.id, size)
                     ? { ...i, quantity: Math.min(i.quantity + 1, MAX_QTY) }
-                    : i)
-              : [...s.items, { product, size, quantity: 1 }],
+                    : i
+                )
+              : [...state.items, { product, size, quantity: 1 }],
           };
         }),
+
       removeItem: (productId, size) =>
-        set((s) => ({ items: s.items.filter((i) => !isLine(i, productId, size)) })),
+        set((state) => ({
+          items: state.items.filter((i) => !isLine(i, productId, size)),
+        })),
+
       updateQuantity: (productId, size, quantity) =>
-        set((s) => ({
+        set((state) => ({
           items:
             quantity < 1
-              ? s.items.filter((i) => !isLine(i, productId, size))
-              : s.items.map((i) =>
+              ? state.items.filter((i) => !isLine(i, productId, size))
+              : state.items.map((i) =>
                   isLine(i, productId, size)
                     ? { ...i, quantity: Math.min(quantity, MAX_QTY) }
-                    : i),
+                    : i
+                ),
         })),
+
       clearCart: () => set({ items: [] }),
     }),
-    { name: "nno-shoes-cart" } // cart survives page refresh
+    { name: "nno-shoes-cart" } // localStorage key: cart survives refresh
   )
 );
 
-export const selectItemCount = (s: CartState) =>
-  s.items.reduce((n, i) => n + i.quantity, 0);
-export const selectSubtotal = (s: CartState) =>
-  s.items.reduce((sum, i) => sum + i.product.price * i.quantity, 0);
+// Selectors return numbers, which is safe with Zustand v5
+export const selectItemCount = (state: CartState) =>
+  state.items.reduce((count, i) => count + i.quantity, 0);
+
+export const selectSubtotal = (state: CartState) =>
+  state.items.reduce((sum, i) => sum + i.product.price * i.quantity, 0);
